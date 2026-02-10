@@ -1,0 +1,8 @@
+s3:
+  bucket: mu-batch-etl-datalake
+  raw_prefix: raw/
+  cleaned_prefix: cleaned/
+  curated_prefix: curated/
+
+api:
+  url: https://api.coincap.io/v2/assets
